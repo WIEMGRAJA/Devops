@@ -1,0 +1,14 @@
+/home/wiem/devops_bridge/timesheet/TimesheetApp/bin/Debug/net8.0/TimesheetApp
+/home/wiem/devops_bridge/timesheet/TimesheetApp/bin/Debug/net8.0/TimesheetApp.deps.json
+/home/wiem/devops_bridge/timesheet/TimesheetApp/bin/Debug/net8.0/TimesheetApp.runtimeconfig.json
+/home/wiem/devops_bridge/timesheet/TimesheetApp/bin/Debug/net8.0/TimesheetApp.dll
+/home/wiem/devops_bridge/timesheet/TimesheetApp/bin/Debug/net8.0/TimesheetApp.pdb
+/home/wiem/devops_bridge/timesheet/TimesheetApp/obj/Debug/net8.0/TimesheetApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/wiem/devops_bridge/timesheet/TimesheetApp/obj/Debug/net8.0/TimesheetApp.AssemblyInfoInputs.cache
+/home/wiem/devops_bridge/timesheet/TimesheetApp/obj/Debug/net8.0/TimesheetApp.AssemblyInfo.cs
+/home/wiem/devops_bridge/timesheet/TimesheetApp/obj/Debug/net8.0/TimesheetApp.csproj.CoreCompileInputs.cache
+/home/wiem/devops_bridge/timesheet/TimesheetApp/obj/Debug/net8.0/TimesheetApp.dll
+/home/wiem/devops_bridge/timesheet/TimesheetApp/obj/Debug/net8.0/refint/TimesheetApp.dll
+/home/wiem/devops_bridge/timesheet/TimesheetApp/obj/Debug/net8.0/TimesheetApp.pdb
+/home/wiem/devops_bridge/timesheet/TimesheetApp/obj/Debug/net8.0/TimesheetApp.genruntimeconfig.cache
+/home/wiem/devops_bridge/timesheet/TimesheetApp/obj/Debug/net8.0/ref/TimesheetApp.dll
